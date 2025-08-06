@@ -32,6 +32,40 @@ export default function Profile() {
           <Text style={styles.statsLabel}>Seguindo</Text>
         </View>
       </View>
+
+      <View style={styles.settingsContainer}>
+        <Text style={styles.sectionTitle}>Configuração da Conta</Text>
+        <TouchableOpacity style={styles.settingItem}>
+          <View style={styles.settingsBlock}>
+            <Ionicons name="person-outline" size={24} color={"#666"} />
+            <View style={styles.settingsText}>
+              <Text style={styles.settingLabel}>Nome do usuário</Text>
+              <Text style={styles.settingValue}>@Joedow</Text>
+            </View>
+          </View>
+          <Ionicons name="chevron-forward" size={20} color={"#ccc"} />
+        </TouchableOpacity>
+        <TouchableOpacity style={styles.settingItem}>
+          <View style={styles.settingsBlock}>
+            <Ionicons name="mail-outline" size={24} color={"#666"} />
+            <View style={styles.settingsText}>
+              <Text style={styles.settingLabel}>Email</Text>
+              <Text style={styles.settingValue}>joedow@Joedow.com</Text>
+            </View>
+          </View>
+          <Ionicons name="chevron-forward" size={20} color={"#ccc"} />
+        </TouchableOpacity>
+        <TouchableOpacity style={styles.settingItem}>
+          <View style={styles.settingsBlock}>
+            <Ionicons name="lock-closed-outline" size={24} color={"#666"} />
+            <View style={styles.settingsText}>
+              <Text style={styles.settingLabel}>Senha</Text>
+              <Text style={styles.settingValue}>******</Text>
+            </View>
+          </View>
+          <Ionicons name="chevron-forward" size={20} color={"#ccc"} />
+        </TouchableOpacity>
+      </View>
     </ScrollView>
   );
 }
@@ -85,5 +119,43 @@ const styles = StyleSheet.create({
   statsItem: {
     flex: 1,
     alignItems: "center",
+  },
+  settingsContainer: {
+    backgroundColor: "#fff",
+    marginBottom: 8,
+  },
+  settingValue: {
+    fontSize: 14,
+    color: "#666",
+  },
+  settingsText: {
+    flex: 1,
+    marginLeft: 16,
+  },
+  settingItem: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    padding: 16,
+    borderWidth: 1,
+    borderColor: "#f0f0f0",
+  },
+  settingsBlock: {
+    flexDirection: "row",
+    alignItems: "center",
+    flex: 1,
+  },
+  sectionTitle: {
+    fontSize: 18,
+    fontWeight: "bold",
+    color: "#333",
+    padding: 16,
+    paddingBottom: 8,
+  },
+
+  settingLabel: {
+    fontSize: 16,
+    color: "#333",
+    marginBottom: 2,
   },
 });
